@@ -1,0 +1,1 @@
+Output dari program ini adalah Meow, karena class Cat meng-override class Animal dan didalam main yang dipanggil itu a.sound, dimana a.sound adalah alamat dari class Cat.
